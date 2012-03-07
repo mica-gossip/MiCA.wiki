@@ -3,12 +3,11 @@ Welcome to the MiCA wiki.
 # Tutorials
 * [Installing MiCA](http://lonnie.princehouse.org/mica/)
 * Creating Protocols
-* * * foo
-* * A simple gossip protocol [TODO]
-* * A compound protocol using the MergeComposite class [TODO]
+  * A simple gossip protocol [TODO]
+  * A compound protocol using the MergeComposite class [TODO]
 * Running MiCA
-* * Simulating many nodes on one machine with the TestHarness class [TODO]
-* * Running many nodes with the Launcher class [TODO]
+  * Simulating many nodes on one machine with the TestHarness class [TODO]
+  * Running many nodes with the Launcher class [TODO]
 * Logging with MiCA [TODO]
 
 # Resources
