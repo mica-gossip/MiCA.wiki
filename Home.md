@@ -8,7 +8,7 @@ Welcome to the MiCA wiki.
 * Running MiCA
   * Simulating many nodes on one machine with the TestHarness class [TODO]
   * Running many nodes with the Launcher class [TODO]
-* [Logging](Logging) and collecting debug information
+* [Logging](wiki/Logging) and collecting debug information
 
 # Resources
 * API reference Javadocs [TODO]
