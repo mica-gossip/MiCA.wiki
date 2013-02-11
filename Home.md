@@ -1,16 +1,13 @@
 Welcome to the MiCA wiki.
 
+# Example Source Code
+* [Constructing the composite protocol and running an experiment with 100 simulated nodes](https://github.com/lprincehouse/MiCA/blob/dev/src/org/princehouse/mica/experiment/ecoop2013/layers/Ecoop2013Correlated.java)
+** Leader election layer: [MinAddressLeaderElection.java](https://github.com/lprincehouse/MiCA/blob/dev/src/org/princehouse/mica/lib/MinAddressLeaderElection.java)
+** Spanning tree overlay layer: [SpanningTreeOverlay.java](https://github.com/lprincehouse/MiCA/blob/dev/src/org/princehouse/mica/lib/SpanningTreeOverlay.java)
+** Tree node-counting layer: [TreeCountNodes.java](https://github.com/lprincehouse/MiCA/blob/dev/src/org/princehouse/mica/example/TreeCountNodes.java)
+** Tree node-labeling layer: [TreeLabelNodes.java](https://github.com/lprincehouse/MiCA/blob/dev/src/org/princehouse/mica/example/TreeLabelNodes.java)
+
+
 # Tutorials
 * [Installing MiCA](http://lonnie.princehouse.org/mica/)
-* Creating Protocols
-  * A simple gossip protocol [TODO]
-  * A compound protocol using the MergeComposite class [TODO]
-* Running MiCA
-  * Simulating many nodes on one machine with the TestHarness class [TODO]
-  * Running many nodes with the Launcher class [TODO]
 * [Logging](wiki/Logging) and collecting debug information
-
-# Resources
-* API reference Javadocs [TODO]
-* Google Group for MiCA users [TODO]
-
