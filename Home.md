@@ -7,7 +7,7 @@ Welcome to the MiCA wiki.
 * Tree node-labeling layer: [TreeLabelNodes.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/example/TreeLabelNodes.java)
 * Putting it all together: Merging and running a simulation of the composite protocol. [ExampleCompositeProtocolTest.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/test/ExampleCompositeProtocolTest.java)
 
-# Important Library Classes Javadocs (documentation is in the comments)
+# Important Library Classes Javadocs
 * [BaseProtocol](http://princehouse.org/mica/doc/org/princehouse/mica/base/BaseProtocol.html) - Base class for protocols
 * [Distribution](http://princehouse.org/mica/doc/org/princehouse/mica/util/Distribution.html) - Used for representing views. Probability-weighted collection of objects.
 * [MergeCorrelated](http://princehouse.org/mica/doc/org/princehouse/mica/lib/abstractions/MergeCorrelated.html) - Correlated merge operator for protocol composition
