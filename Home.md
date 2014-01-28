@@ -1,4 +1,7 @@
-Welcome to the MiCA wiki.
+# Reference
+* [Installing MiCA](http://lonnie.princehouse.org/mica/)
+* [Debugging and logging HOWTO](wiki/Logging) and collecting debug information
+* [Javadocs](http://lonnie.princehouse.org/mica/doc/)
 
 # Example Composite Protocol
 * Leader election protocol: [MinAddressLeaderElection.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/lib/MinAddressLeaderElection.java)
@@ -17,7 +20,3 @@ Welcome to the MiCA wiki.
 * [MicaOptions](http://princehouse.org/mica/doc/org/princehouse/mica/base/model/MicaOptions.html) - Command line options for TestHarness specify number of nodes, network topology, etc.
 * [Launcher](http://princehouse.org/mica/doc/org/princehouse/mica/util/Launcher.html) - Launch a single MiCA node from the command line.
 
-# Tutorials and Reference
-* [Installing MiCA](http://lonnie.princehouse.org/mica/)
-* [Debugging and logging HOWTO](wiki/Logging) and collecting debug information
-* [Javadocs](http://lonnie.princehouse.org/mica/doc/)
