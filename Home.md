@@ -7,6 +7,14 @@ Welcome to the MiCA wiki.
 * Tree node-counting layer: [TreeCountNodes.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/example/TreeCountNodes.java)
 * Tree node-labeling layer: [TreeLabelNodes.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/example/TreeLabelNodes.java)
 
+# Notable Library Classes (documentation is in the comments)
+* BaseProtocol
+* Distribution
+* MergeCorrelated
+* MergeIndependent
+* Overlay
+* Launcher
+* TestHarness
 
 # Tutorials
 * [Installing MiCA](http://lonnie.princehouse.org/mica/)
