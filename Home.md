@@ -1,13 +1,13 @@
 Welcome to the MiCA wiki.
 
-# Example Source Code
-* [Constructing the composite protocol and running an experiment with 100 simulated nodes](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/experiment/ecoop2013/layers/Ecoop2013Correlated.java)
-* Leader election layer: [MinAddressLeaderElection.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/lib/MinAddressLeaderElection.java)
-* Spanning tree overlay layer: [SpanningTreeOverlay.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/lib/SpanningTreeOverlay.java)
-* Tree node-counting layer: [TreeCountNodes.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/example/TreeCountNodes.java)
+# Example Source Code: A four layer composite protocol 
+* Leader election protocol: [MinAddressLeaderElection.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/lib/MinAddressLeaderElection.java)
+* Spanning tree overlay protocol: [SpanningTreeOverlay.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/lib/SpanningTreeOverlay.java)
+* Tree node-counting protocol: [TreeCountNodes.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/example/TreeCountNodes.java)
 * Tree node-labeling layer: [TreeLabelNodes.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/example/TreeLabelNodes.java)
+* Putting it all together: Merging and running a simulation of the composite protocol. [ExampleCompositeProtocolTest.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/test/ExampleCompositeProtocolTest.java)
 
-# Notable Library Classes (documentation is in the comments)
+# Notable Library Classes Javadocs (documentation is in the comments)
 * BaseProtocol
 * Distribution
 * MergeCorrelated
