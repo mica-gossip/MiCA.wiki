@@ -5,7 +5,8 @@
 * [Debugging and logging HOWTO](wiki/Logging) and collecting debug information
 * [Javadocs](http://lonnie.princehouse.org/mica/doc/)
 
-# Example Composite Protocol
+# Example Composite Protocol Code
+Example implementation of four simple protocols, composition into a composite protocol using the correlated merge operator, and running a simulation of the composite using the TestHarness class.
 * Leader election protocol: [MinAddressLeaderElection.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/lib/MinAddressLeaderElection.java)
 * Spanning tree overlay protocol: [SpanningTreeOverlay.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/lib/SpanningTreeOverlay.java)
 * Tree node-counting protocol: [TreeCountNodes.java](https://github.com/lprincehouse/MiCA/blob/master/src/org/princehouse/mica/example/TreeCountNodes.java)
