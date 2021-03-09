@@ -1,7 +1,7 @@
 # Reference
 * [Installing MiCA](http://lonnie.princehouse.org/mica/)
 * [The MiCA paper (PDF)](http://princehouse.org/mica/mica_paper.pdf)
-* [Introduction video](http://princehouse.org/mica/mica_video.wmv)
+* [Introduction video](http://princehouse.org/mica/mica_video.wmv) (defunct - TODO)
 * [Debugging and logging HOWTO](wiki/Logging) and collecting debug information
 * [Javadocs](http://lonnie.princehouse.org/mica/doc/)
 
